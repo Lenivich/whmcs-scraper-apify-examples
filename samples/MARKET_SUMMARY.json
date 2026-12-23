@@ -1,0 +1,139 @@
+{
+  "generatedAt": "2026-12-22T12:16:06Z",
+  "mode": "browse",
+  "category": "recently-updated",
+  "searchQuery": null,
+  "totalRecords": 20,
+  "productsCount": 20,
+  "vendorsCount": 0,
+  "uniqueVendorsSeen": 15,
+  "pricing": {
+    "freeCount": 7,
+    "commercialCount": 13,
+    "pricedCommercialCount": 12,
+    "min": 5.95,
+    "max": 160.0,
+    "avg": 39.95,
+    "median": 14.0
+  },
+  "quality": {
+    "avgRating": 5.0,
+    "avgVendorReplyRate": 33.3
+  },
+  "maintenanceHealth": {
+    "active": 20
+  },
+  "whmcsCompatibility": {
+    "productsWithVersionData": 19,
+    "whmcs9CompatibleCount": 17,
+    "whmcs9AdoptionPct": 89.5,
+    "whmcs813CompatibleCount": 14,
+    "whmcs813AdoptionPct": 73.7
+  },
+  "topCategories": [
+    {
+      "category": "Templates & Themes",
+      "count": 4
+    },
+    {
+      "category": "Provisioning Modules",
+      "count": 4
+    },
+    {
+      "category": "Support Tools",
+      "count": 3
+    },
+    {
+      "category": "Email & Notifications",
+      "count": 3
+    },
+    {
+      "category": "Billing & Invoicing",
+      "count": 2
+    },
+    {
+      "category": "Payment Gateways",
+      "count": 1
+    },
+    {
+      "category": "Order Management",
+      "count": 1
+    },
+    {
+      "category": "Accounting & Finance",
+      "count": 1
+    },
+    {
+      "category": "Productivity",
+      "count": 1
+    }
+  ],
+  "topVendors": [
+    {
+      "vendorName": "Provonic",
+      "productsCount": 4
+    },
+    {
+      "vendorName": "Arahoster",
+      "productsCount": 2
+    },
+    {
+      "vendorName": "WDES",
+      "productsCount": 2
+    },
+    {
+      "vendorName": "HostModules",
+      "productsCount": 1
+    },
+    {
+      "vendorName": "GenShift",
+      "productsCount": 1
+    },
+    {
+      "vendorName": "HostingSupport.ai",
+      "productsCount": 1
+    },
+    {
+      "vendorName": "Frosvo",
+      "productsCount": 1
+    },
+    {
+      "vendorName": "UTOPAY",
+      "productsCount": 1
+    },
+    {
+      "vendorName": "K & K Web Services",
+      "productsCount": 1
+    },
+    {
+      "vendorName": "BladeCP",
+      "productsCount": 1
+    }
+  ],
+  "topRatedProducts": [
+    {
+      "title": "GenShift VPS – Reseller VPS Provisioning Module for WHMCS",
+      "rating": 5.0,
+      "reviewsCount": 3,
+      "url": "https://marketplace.whmcs.com/product/9182-genshift-vps-reseller-vps-provisioning-module-for-whmcs"
+    },
+    {
+      "title": "One Step Order Form For WHMCS",
+      "rating": 5.0,
+      "reviewsCount": 2,
+      "url": "https://marketplace.whmcs.com/product/9173-one-step-order-form-for-whmcs"
+    },
+    {
+      "title": "Clients MCP Server for WHMCS",
+      "rating": 5.0,
+      "reviewsCount": 2,
+      "url": "https://marketplace.whmcs.com/product/9167-clients-mcp-server-for-whmcs"
+    },
+    {
+      "title": "Hosting Support.ai – AI Support Agent for WHMCS Ticket & Live Chat",
+      "rating": 5.0,
+      "reviewsCount": 1,
+      "url": "https://marketplace.whmcs.com/product/9180-hosting-supportai-ai-support-agent-for-whmcs-ticket-live-chat"
+    }
+  ]
+}
